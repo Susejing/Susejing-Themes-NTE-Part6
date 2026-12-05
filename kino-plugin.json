@@ -1,7 +1,7 @@
 {
   "id": "susejing-nte-clean-part6",
   "name": "Susejing NTE Clean Part 6",
-  "version": "1.4.0",
+  "version": "1.4.1",
   "apiVersion": 26,
   "entry": "plugin.js",
   "icon": "icon.png",
@@ -426,8 +426,8 @@
     "screen"
   ],
   "screen": {
-    "label": "Susejing NTE Clean Part 6",
-    "labelEn": "Susejing NTE Clean Part 6",
+    "label": "NTE Parte 6",
+    "labelEn": "NTE Parte 6",
     "icon": "palette",
     "menuOpens": "screen",
     "opensFrom": [
